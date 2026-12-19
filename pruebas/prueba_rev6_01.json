@@ -1,0 +1,60 @@
+{
+ "archivo": "prueba_rev6_01.mp4",
+ "titulo": "EN ESTE PUEBLO TODOS TE INDICAN EL CAMINO SEÑALANDO HACIA TU ESPALDA!",
+ "premisa": "En este pueblo, todos te indican el camino señalando hacia tu espalda. Siempre hacia atrás. (el que señala hacia atrás avisa que ya viene el siguiente forastero; al final el protagonista levanta el brazo solo y se vuelve uno de ellos)",
+ "duracion_s": 71.0,
+ "qc": {
+  "resultado": "PASS",
+  "resolucion": "1080x1920",
+  "fps": 30,
+  "lufs": -14.2,
+  "pico_real_dbtp": -3.3,
+  "narracion_s": 69.67,
+  "tamano_bytes": 57113926,
+  "checks": {
+   "resolucion": true,
+   "fps": true,
+   "codec_video": true,
+   "bt709": true,
+   "codec_audio": true,
+   "duracion_min": true,
+   "cuadros": true,
+   "audio>=video": true,
+   "lufs": true,
+   "pico_real": true,
+   "narracion>=59.5": true,
+   "cola<=1s": true,
+   "cuadros_negros": true,
+   "cuadros_blancos": true,
+   "duplicados_consecutivos": true,
+   "textos_zona_segura": true,
+   "textos_encimados": true,
+   "sin_NaN": true,
+   "asr_voz_vs_guion": true,
+   "hoja_de_contactos_revisada": true
+  }
+ },
+ "mejoras": [
+  "Personaje nuevo (Avatar rev6) con bisel suave: abdomen + pecho separados, cuello + cabeza, hombros/codos/muñecas/manos con puño e índice para señalar, orejas, nariz, tobillos y zapatos de cuero con suela",
+  "Detalles de ropa: cinturón con hebilla metálica, costuras laterales, rayas de pantalón, bastas, puños, solapas/botones/pañuelo 3D del protagonista; materiales diferenciados (tela, cuero, metal, piel) con IBL propio",
+  "Cejas 3D que suben/bajan/se inclinan con la emoción, párpados, mirada con micro-sacadas, parpadeo y emociones (susto, desconfianza, sorpresa, tristeza); boca por vocales",
+  "IK de piernas con pies apoyados y marcha acompasada con la distancia (sin patinar); caminar y correr con contrapeso de brazos, rotación de torso y balanceo de cadera",
+  "IK de brazos (reachArm) y apuntado (aimArm): señalar con anticipación + sobrepaso + temblor, mano a la boca (shh), manos en los hombros, brazo que sube a tirones",
+  "Sistema de actuación en capas (idle vivo con cambio de peso, gestos del habla por palabra, acciones con anticipación/ease/follow-through/overlapping): point, look, turn, scare, nod, shake, shrug, shiver, clap, beckon",
+  "Cámara con intención: travelling lateral, sobre el hombro, órbita, dolly-in/out, plano alto, cámara subjetiva del 'seguidor', cambios de perspectiva en los giros",
+  "Rim light (fresnel por material) y sombra de contacto bajo cada personaje (AO falso); IBL solo para los avatares",
+  "Test de movimiento automatizado (muestras de pose cada 0,25 s, ventanas de 1 s): de 81 ventanas quietas a 3 de 826; hoja de cuadros cada 0,5 s revisada a mano",
+  "Limitador de la mezcla a 0,66 y loudnorm -13,6 (enc6.sh): el AAC sobrepasaba +2,7 dB con los booms graves (+0,7 dBTP con 0,84)"
+ ],
+ "pendientes": [
+  "Ambient occlusion real (SSAO/GTAO) no implementada: solo sombra de contacto, IBL y rim light",
+  "Pliegues de tela solo como costuras y rayas; sin simulación ni geometría de arrugas",
+  "Dedos individuales solo en grupos (3 + índice + pulgar); sin articulación por falange",
+  "Correr es una marcha rápida con inclinación (sin fase de vuelo real)",
+  "3 ventanas de 1 s sin movimiento sobre 826 (NPC de fondo fuera de cuadro en t≈6,25 y t≈37)",
+  "Hay planos nocturnos (d60b) con la cámara muy cerca de la espalda del protagonista; encuadre repetido en esa escena",
+  "Narración de 69,7 s (el objetivo del canal es 60–66 s): el video dura 71,0 s",
+  "No se probó la voz secundaria con ASR sobre el MP4 final, solo sobre cada frase (23/23 líneas OK, falta 'hacia' en s15)"
+ ],
+ "nota": "Video de prueba pedido a mano (19/12/2026): no se programa ni se publica."
+}
