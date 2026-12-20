@@ -1,0 +1,147 @@
+{
+ "archivo": "pruebas/prueba_voz_03.mp4",
+ "titulo": "EN ESTE PUEBLO TODAS LAS CASAS SON DEL MISMO COLOR, Y SI UNA AMANECE DISTINTA, SU DUEÑO YA NO ESTA!",
+ "premisa": "En este pueblo todas las casas son del mismo color (crema), y si una amanece distinta, su dueño ya no está (mecánica: la casa se bebe el color de su dueño — a ti te aparece una mancha morada en la puerta, pintas la casa de crema y a la mañana vuelve a estar morada, tu traje se destiñe; giro: asimilación — los vecinos crema son los dueños ya drenados; tu casa queda morada entera, tú quedas color crema y el panadero 'desaparecido', también crema, te da la bienvenida).",
+ "duracion_s": 68.27,
+ "qc": {
+  "resultado": "PASS",
+  "detalle": {
+   "resolucion": "1080x1920",
+   "fps": "30/1",
+   "codec_video": "h264 High yuv420p",
+   "bt709": "bt709/bt709/bt709",
+   "codec_audio": "aac 2ch 193422",
+   "duracion_min": "68.27s (min 60.0)",
+   "cuadros": "2048 cuadros vs 2048.0",
+   "audio>=video": "audio 68.27 vs video 68.27",
+   "lufs": "-14.3 LUFS",
+   "pico_real": "-3.2 dBTP",
+   "narracion>=59.5": "66.93s",
+   "cola<=1s": "0.99s tras el slam",
+   "cuadros_negros": "0",
+   "cuadros_blancos": "0",
+   "duplicados_consecutivos": "racha 0",
+   "textos_zona_segura": "3099 cuadros con texto, 0 fuera: []",
+   "textos_encimados": "0",
+   "sin_NaN": "0 avisos",
+   "asr_voz_vs_guion": "registrado por el operador",
+   "hoja_de_contactos_revisada": "registrado por el operador"
+  },
+  "asr_mp4": "20/20 tramos (14 líneas + 6 días) sobre el audio del MP4 final, 0/215 palabras faltantes (asr_blanky.py)",
+  "linter": "LINT OK 14 líneas (copia de lint_blanky.py de prueba_voz_02 con 'siete' en el diccionario; la puntuación nueva no chocó con el linter)",
+  "test_movimiento": "0 ventanas de 1 s quietas en 645 (muestras cada 0,25 s, 9 personajes)",
+  "aceptacion_visual": "3 hojas de prueba (68 cuadros c/u), 3 de corrección del plano del rodillo y hoja final de 69 cuadros del render; corregidos: vecino tapando la cámara (gancho, día 1, día 2), protagonista tapando la puerta/pared (día 7, día 30, día 60), cámara dentro de la casa en el primer plano del día 7, órbita cenital que solo mostraba el sombrero (giro 1), traje que seguía morado al 'desteñirse' (colores por vértice y texturas del torso), anteojos que se volvían grises, sobreexposición del final"
+ },
+ "voz": {
+  "motor": "Supertonic 3 (sherpa-onnx 2.0.3, sherpa-onnx-supertonic-3-tts-int8-2026-05-11)",
+  "hablante": "sid 8 (voz oficial de Blanky)",
+  "velocidad_base": 1.28,
+  "velocidades_usadas": [
+   1.216,
+   1.2224,
+   1.2352,
+   1.2672,
+   1.2928,
+   1.3248,
+   1.3376
+  ],
+  "dias": 1.0,
+  "num_steps": 16,
+  "tono_semitonos": 0,
+  "eq": "igual que gen_st.py (pasa-altos 70 Hz, +2 dB 1,1 kHz, +1,5 dB 180 Hz)",
+  "personajes": "habituales de gen_st.py: kid sid 2 a 1.1 (+18 %), mom sid 3 a 1.0, deep sid 6 a 0.8 + saturación"
+ },
+ "metodo_prosodia": {
+  "guion": "frases conversacionales con puntuación real (comas, ':' y '?'), sin cortar grupos gramaticales; campos ritmo/enf/dyn por línea",
+  "sintesis": "oración entera por llamada (22 oraciones del narrador); 3 tomas por oración (hasta 6 si ASR < 0,97)",
+  "eleccion_de_toma": "ASR ≥ 0,97 → mayor desvío de F0 (semitonos) + final descendente (o no descendente en preguntas) + comas con pausa natural − parecido de la curva melódica con la oración anterior (> 0,7)",
+  "pausas_internas": "cada signo se ubica en la toma y se valida con Whisper (mitad izquierda exacta); 20/20 ubicados: 19 micro-pausas insertadas y 1 natural, 94–210 ms (media 133); comas 80–180 ms con ±18 %",
+  "pausas_entre_oraciones": "misma línea 268–376 ms (media 302); entre líneas 320–396; cambio de beat (días y paso al giro) 450–613; día→texto 260–360; silencios iniciales/finales recortados antes",
+  "ritmo": "velocidad por oración 1.216–1.338 (rapido +4,5 %, intro +3,5 %, normal ±1 %, clave −3,5 %, giro −4,5 %, remate −5 %); nunca dos seguidas iguales",
+  "enfasis_dinamica": "normalización por RMS del habla y luego −1,5 a +1,2 dB según la función de la frase; +1,5 dB suave en 10 palabras clave (distinta, morado, casa, azul, clara, morada, gris, silueta, crema ×2)",
+  "respiracion": "sin ruidos agregados ni muletillas",
+  "subtitulos_bocas": "tiempos por palabra por tramo entre signos (más precisos que el reparto por línea entera)",
+  "hallazgo": "Supertonic a 1.28 no hace pausa en las comas (0/4 en el párrafo de prueba); silence_scale y cambiar la puntuación (; : — ,, ...) no lo arreglan de forma estable",
+  "fuentes": "shorts-assets/src/prueba_voz_03/ (gen_prosodia.py, prosodia.py, pv3lib.py, VOZ.md)"
+ },
+ "antes_vs_despues": {
+  "parrafo": "En este pueblo, todas las casas son del mismo color. Si una amanece distinta, alguien se va esa misma noche. Los vecinos lo saben, pero nadie dice nada. ¿Y la tuya, de qué color amaneció hoy?",
+  "A_gen_st_actual": {
+   "f0_mediana_hz": 115.0,
+   "f0_desvio_hz": 17.9,
+   "f0_desvio_st": 2.58,
+   "f0_p10_p90_hz": [
+    97.2,
+    142.1
+   ],
+   "comas_con_pausa_60ms": "1/4",
+   "pausas_comas_ms": [
+    70,
+    0,
+    0
+   ],
+   "pausas_fin_oracion_ms": [
+    240,
+    145,
+    200
+   ],
+   "pausa_media_ms": 109.2,
+   "pausa_desvio_ms": 93.1,
+   "pausa_media_comas_ms": 23.3,
+   "pausa_media_fin_ms": 195.0,
+   "silabas_s_por_oracion": [
+    6.24,
+    7.98,
+    7.79,
+    7.14
+   ],
+   "silabas_s_media": 7.29,
+   "silabas_s_desvio": 0.68,
+   "asr": 1.0,
+   "duracion_s": 9.42
+  },
+  "B_metodo_nuevo": {
+   "f0_mediana_hz": 118.3,
+   "f0_desvio_hz": 25.7,
+   "f0_desvio_st": 3.49,
+   "f0_p10_p90_hz": [
+    93.8,
+    159.4
+   ],
+   "comas_con_pausa_60ms": "4/4",
+   "pausas_comas_ms": [
+    115,
+    85,
+    175,
+    90
+   ],
+   "pausas_fin_oracion_ms": [
+    380,
+    400,
+    410
+   ],
+   "pausa_media_ms": 236.4,
+   "pausa_desvio_ms": 141.6,
+   "pausa_media_comas_ms": 116.2,
+   "pausa_media_fin_ms": 396.7,
+   "silabas_s_por_oracion": [
+    7.29,
+    7.77,
+    8.9,
+    7.92
+   ],
+   "silabas_s_media": 7.97,
+   "silabas_s_desvio": 0.59,
+   "asr": 1.0,
+   "duracion_s": 9.67
+  },
+  "lectura": "B: 4/4 comas audibles (A 1/4), +44 % de desvío de F0 (25,7 vs 17,9 Hz; 3,49 vs 2,58 st) y pausas jerarquizadas (comas ~116 ms, fin de oración ~397 ms). Las pausas entre oraciones medidas quedan en el borde alto (colas de cada clip). El ritmo medido en sílabas/s NO salió más variado que en A (desvío 0,59 vs 0,68): la variación de velocidad de ±3–6 % queda por debajo del ruido natural del TTS entre oraciones. ASR 1,0 en ambas."
+ },
+ "pendientes": [
+  "Escuchar y aprobar/rechazar la locución (elegida por medidas + ASR; nadie la escuchó con oídos humanos).",
+  "La continuidad melódica entre oraciones (punto 10 del pedido) es limitada: cada oración se sintetiza aparte para variar la velocidad.",
+  "Si se aprueba: llevar gen_prosodia.py/prosodia.py a src/common (o rev6_common) y actualizar itzblanky.md §3.5; la generación tarda ~7 min por short (vs ~45 s) por las tomas y la validación ASR.",
+  "Duración 68,3 s (encima del objetivo 60–66 s): las pausas agregan ~8 s; para el método nuevo conviene ~190 palabras en vez de ~215.",
+  "Video de prueba: no se programa ni se publica; la premisa no se anotó en blanky-premisas.md."
+ ]
+}
