@@ -1,0 +1,189 @@
+{
+ "archivo": "pruebas/prueba_voz_02.mp4",
+ "titulo": "EN ESTE PUEBLO EL PANADERO HORNEA UN PAN CON LA CARA DE CADA VECINO, Y NADIE SE COME EL SUYO!",
+ "premisa": "En este pueblo el panadero hornea un pan con la cara de cada vecino, y nadie se come el suyo (mecánica: doble comestible / vudú de pan; giro: transformación — el que se come su pan se vuelve pan y termina, del tamaño de una figurita, en la vidriera para el próximo forastero).",
+ "duracion_s": 66.33,
+ "qc": {
+  "resultado": "PASS",
+  "detalle": {
+   "resolucion": "1080x1920",
+   "fps": "30/1",
+   "codec_video": "h264 High yuv420p",
+   "bt709": "bt709/bt709/bt709",
+   "codec_audio": "aac 2ch 193957",
+   "duracion_min": "66.33s (min 60.0)",
+   "cuadros": "1990 cuadros vs 1990.0",
+   "audio>=video": "audio 66.33 vs video 66.33",
+   "lufs": "-14.3 LUFS",
+   "pico_real": "-2.9 dBTP",
+   "narracion>=59.5": "64.99s",
+   "cola<=1s": "0.99s tras el slam",
+   "cuadros_negros": "0",
+   "cuadros_blancos": "0",
+   "duplicados_consecutivos": "racha 0",
+   "textos_zona_segura": "1944 cuadros con texto, 0 fuera: []",
+   "textos_encimados": "0",
+   "sin_NaN": "0 avisos",
+   "asr_voz_vs_guion": "registrado por el operador",
+   "hoja_de_contactos_revisada": "registrado por el operador"
+  },
+  "asr_mp4": "14/14 líneas (similitud 1,0 en todas); ASR por frase 20/20, 0/182 palabras faltantes",
+  "linter": "LINT OK 14 líneas (copia de lint_blanky.py en la carpeta de la prueba con 'siete' en el diccionario de números)",
+  "test_movimiento": "3 ventanas de 1 s quietas (antes 13): solo el protagonista ya convertido en pan dentro de la vidriera (objeto inmóvil a propósito, con bamboleo que se apaga)",
+  "aceptacion_visual": "hojas de cuadros revisadas (prueba de 42 cuadros, 19 de corrección y 50 del render final); corregidos: panes de la vidriera que tocaban el estante de arriba y cabezas fuera de cuadro, barba del panadero que parecía una bola, cámara dentro del horno, protagonista y aldeano tapando la cámara en el depósito y en d60/twist2, aldeanos amontonados"
+ },
+ "voz_elegida": {
+  "motor": "Kokoro v1.0 vía sherpa-onnx 2.0.3 (léxico español propio con espeak-ng es-419)",
+  "modelo": "kokoro-multi-lang-v1_0",
+  "hablante": "em_santa (sid 53)",
+  "velocidad": 1.0,
+  "dias": "misma voz y velocidad",
+  "ajuste_tono": "+2 semitonos (ffmpeg rubberband, formantes preservados)",
+  "otros": "pasa-altos 70 Hz; frase entera; 1 toma (Kokoro es determinista) verificada con Whisper small",
+  "personajes": "Supertonic 3: kid sid 1 +3 st; panadero (deep) sid 6 a 0.9 -2 st + saturación; ninguno usa la voz del narrador"
+ },
+ "medidas_voz_elegida": {
+  "f0_mediana_hz": 158.7,
+  "p10_hz": 113.3,
+  "p90_hz": 220.6,
+  "desvio_hz": 44.4,
+  "silabas_s": 4.98,
+  "medido_sobre": "narración final del short (solo líneas del narrador, incluidos los días), YIN 65-500 Hz"
+ },
+ "referencia": {
+  "f0_mediana_hz": 190,
+  "p10_hz": 115,
+  "p90_hz": 325,
+  "desvio_hz": 80,
+  "objetivo_f0_mediana_hz": "150-170"
+ },
+ "candidatas": [
+  {
+   "voz": "Supertonic 3 sid 5 @1.15 0 st",
+   "f0_mediana": 135.7,
+   "p10": 99.43,
+   "p90": 185.53,
+   "desvio": 31.13,
+   "silabas_s": 6.08,
+   "asr": 0.981,
+   "nota": "masculina, grave para el objetivo [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 5 @1.15 +2 st",
+   "f0_mediana": 156.6,
+   "p10": 116.73,
+   "p90": 212.4,
+   "desvio": 35.97,
+   "silabas_s": 6.02,
+   "asr": 0.963,
+   "nota": "cerca; ASR irregular ('peliz con') [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 5 @1.15 +2 st (ronda 2)",
+   "f0_mediana": 148.32,
+   "p10": 116.22,
+   "p90": 210.38,
+   "desvio": 36.68,
+   "silabas_s": 5.75,
+   "asr": 0.946,
+   "nota": "toma a toma la mediana baja a 148 [3 frases x2 tomas]"
+  },
+  {
+   "voz": "Supertonic 3 sid 5 @1.2 +2 st",
+   "f0_mediana": 146.9,
+   "p10": 112.07,
+   "p90": 207.42,
+   "desvio": 36.37,
+   "silabas_s": 6.03,
+   "asr": 1.0,
+   "nota": "bien, mediana 147 (bajo el objetivo) [3 frases x2 tomas]"
+  },
+  {
+   "voz": "Supertonic 3 sid 5 @1.25 0 st",
+   "f0_mediana": 146.5,
+   "p10": 107.4,
+   "p90": 195.6,
+   "desvio": 41.73,
+   "silabas_s": 6.47,
+   "asr": 0.963,
+   "nota": "apurada (6,5 síl/s) [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 5 @1.25 +2 st",
+   "f0_mediana": 151.13,
+   "p10": 125.67,
+   "p90": 199.8,
+   "desvio": 28.37,
+   "silabas_s": 6.54,
+   "asr": 0.963,
+   "nota": "apurada y con poca variación [3 frases]"
+  },
+  {
+   "voz": "Kokoro v1.0 em_santa @1.0 +1 st",
+   "f0_mediana": 148.4,
+   "p10": 105.4,
+   "p90": 204.9,
+   "desvio": 40.53,
+   "silabas_s": 5.61,
+   "asr": 0.991,
+   "nota": "mediana 148 [3 frases]"
+  },
+  {
+   "voz": "Kokoro v1.0 em_santa @1.0 +2 st",
+   "f0_mediana": 155.17,
+   "p10": 111.6,
+   "p90": 217.3,
+   "desvio": 44.3,
+   "silabas_s": 5.61,
+   "asr": 0.991,
+   "nota": "ELEGIDA [3 frases]"
+  },
+  {
+   "voz": "Kokoro v1.0 em_santa @1.0 +2 st (ronda 2)",
+   "f0_mediana": 160.83,
+   "p10": 115.17,
+   "p90": 216.27,
+   "desvio": 37.87,
+   "silabas_s": 4.87,
+   "asr": 1.0,
+   "nota": "ELEGIDA: dentro de 150-170, p10 = referencia [3 frases]"
+  },
+  {
+   "voz": "Kokoro v1.0 em_santa @1.1 +2 st",
+   "f0_mediana": 155.83,
+   "p10": 112.97,
+   "p90": 220.73,
+   "desvio": 47.43,
+   "silabas_s": 5.79,
+   "asr": 0.972,
+   "nota": "se come la D ('Tía treinta') [3 frases]"
+  },
+  {
+   "voz": "Kokoro v1.0 em_alex @1.0 +2 st",
+   "f0_mediana": 147.1,
+   "p10": 113.53,
+   "p90": 197.13,
+   "desvio": 33.4,
+   "silabas_s": 5.6,
+   "asr": 0.991,
+   "nota": "mediana 147, menos variación [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 8 @1.28 +2 st (voz actual)",
+   "f0_mediana": 133.2,
+   "p10": 108.73,
+   "p90": 168.5,
+   "desvio": 23.47,
+   "silabas_s": 6.64,
+   "asr": 0.946,
+   "nota": "referencia: grave y monótona [3 frases]"
+  }
+ ],
+ "pendientes": [
+  "Escuchar y aprobar/rechazar la voz masculina (elegida por medidas + ASR; nadie la escuchó).",
+  "Ninguna voz sintética llega a la variación de la referencia (desvío 44 vs 80 Hz, p90 221 vs 325).",
+  "Kokoro necesita espeak-ng (apt) para armar el léxico español en cada contenedor; si apt no está disponible, la alternativa es Supertonic sid 5 a 1.2 +2 st (mediana ~147 Hz).",
+  "Si se aprueba: actualizar itzblanky.md §3.5 con la receta de src/prueba_voz_02/VOZ.md y agregar 'siete' (y otros números) al diccionario de lint_blanky.py.",
+  "Video de prueba: no se programa ni se publica; la premisa no se anotó en blanky-premisas.md."
+ ]
+}
