@@ -1,0 +1,228 @@
+{
+ "archivo": "pruebas/prueba_voz_01.mp4",
+ "titulo": "EN ESTE PUEBLO NADIE SE QUITA EL SOMBRERO, NI PARA DORMIR!",
+ "premisa": "En este pueblo nadie se quita el sombrero, ni para dormir (mecánica: prenda/tabú de quitársela; giro: debajo de los sombreros no hay cabeza y, tras cien días, el tuyo también se quedó con la tuya).",
+ "duracion_s": 63.87,
+ "qc": {
+  "resultado": "PASS",
+  "detalle": {
+   "resolucion": "1080x1920",
+   "fps": "30/1",
+   "codec_video": "h264 High yuv420p",
+   "bt709": "bt709/bt709/bt709",
+   "codec_audio": "aac 2ch 192648",
+   "duracion_min": "63.87s (min 60.0)",
+   "cuadros": "1916 cuadros vs 1916.0",
+   "audio>=video": "audio 63.87 vs video 63.87",
+   "lufs": "-13.9 LUFS",
+   "pico_real": "-3.3 dBTP",
+   "narracion>=59.5": "62.55s",
+   "cola<=1s": "0.97s tras el slam",
+   "cuadros_negros": "0",
+   "cuadros_blancos": "0",
+   "duplicados_consecutivos": "racha 0",
+   "textos_zona_segura": "1871 cuadros con texto, 0 fuera: []",
+   "textos_encimados": "0",
+   "sin_NaN": "0 avisos",
+   "asr_voz_vs_guion": "registrado por el operador",
+   "hoja_de_contactos_revisada": "registrado por el operador"
+  },
+  "asr_mp4": "16/16 líneas; única diferencia 'debajo'->'de bajo' (ortografía de Whisper)",
+  "linter": "LINT OK 16 líneas",
+  "test_movimiento": "0 ventanas de 1 s quietas tras correcciones (antes 8)",
+  "aceptacion_visual": "hojas de cuadros revisadas; corregidos: cámaras dentro de personajes en el interior, hueco negro tipo bola, barba negra que parecía un agujero en la cara"
+ },
+ "voz_elegida": {
+  "motor": "Supertonic 3 vía sherpa-onnx 2.0.3",
+  "modelo": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11",
+  "hablante": "sid 2",
+  "velocidad": 1.25,
+  "num_steps": 16,
+  "dias": "misma voz a 1.0",
+  "ajuste_tono": "+1 semitono (ffmpeg rubberband, formantes preservados)",
+  "otros": "pasa-altos 70 Hz; frase entera; mejor de 4 tomas por ASR",
+  "personajes": "mom sid 3; deep sid 6 a 0.9, -2 st"
+ },
+ "medidas_voz_elegida": {
+  "f0_mediana_hz": 183.7,
+  "p10_hz": 141.9,
+  "p90_hz": 251.0,
+  "desvio_hz": 40.8,
+  "silabas_s": 5.89,
+  "medido_sobre": "narración final del short (solo líneas de la narradora), YIN 65-500 Hz"
+ },
+ "referencia": {
+  "f0_mediana_hz": 190,
+  "p10_hz": 115,
+  "p90_hz": 325,
+  "desvio_hz": 80
+ },
+ "candidatas": [
+  {
+   "voz": "Supertonic 3 sid 0 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 191.37,
+   "p10": 161.03,
+   "p90": 253.63,
+   "desvio": 34.43,
+   "silabas_s": 4.85,
+   "nota": "femenina; rango estrecho (p10 ~162) [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 1 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 204.47,
+   "p10": 171.7,
+   "p90": 257.67,
+   "desvio": 36.97,
+   "silabas_s": 5.4,
+   "nota": "femenina aguda, mediana ~205 [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 2 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 179.17,
+   "p10": 133.17,
+   "p90": 231.4,
+   "desvio": 37.13,
+   "silabas_s": 4.67,
+   "nota": "femenina media: la más cercana (mayor caída a graves) [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 3 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 200.03,
+   "p10": 182.2,
+   "p90": 261.07,
+   "desvio": 32.13,
+   "silabas_s": 5.75,
+   "nota": "femenina aguda, rango estrecho [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 4 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 162.1,
+   "p10": 135.6,
+   "p90": 199.0,
+   "desvio": 23.5,
+   "silabas_s": 4.99,
+   "nota": "mediana ~160, poca variación [1 frase]"
+  },
+  {
+   "voz": "Supertonic 3 sid 5 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 138.7,
+   "p10": 105.6,
+   "p90": 188.8,
+   "desvio": 31.47,
+   "silabas_s": 4.97,
+   "nota": "masculina más aguda disponible (~140-148): alternativa si la referencia es hombre [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 6 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 93.3,
+   "p10": 81.7,
+   "p90": 121.4,
+   "desvio": 14.9,
+   "silabas_s": 5.0,
+   "nota": "masculina grave, monótona [1 frase]"
+  },
+  {
+   "voz": "Supertonic 3 sid 7 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 102.9,
+   "p10": 90.8,
+   "p90": 130.8,
+   "desvio": 16.6,
+   "silabas_s": 5.99,
+   "nota": "masculina grave [1 frase]"
+  },
+  {
+   "voz": "Supertonic 3 sid 8 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 121.5,
+   "p10": 98.6,
+   "p90": 146.9,
+   "desvio": 23.3,
+   "silabas_s": 5.12,
+   "nota": "voz actual de Blanky (~124) [1 frase]"
+  },
+  {
+   "voz": "Supertonic 3 sid 9 @1.0",
+   "motor": "Supertonic 3 (sherpa-onnx 2.0.3)",
+   "f0_mediana": 93.9,
+   "p10": 75.2,
+   "p90": 118.9,
+   "desvio": 15.8,
+   "silabas_s": 4.66,
+   "nota": "masculina muy grave [1 frase]"
+  },
+  {
+   "voz": "Kokoro v1.0 ef_dora @1.0",
+   "motor": "Kokoro v1.0 (sherpa-onnx 2.0.3 + léxico espeak-ng es-419)",
+   "f0_mediana": 176.07,
+   "p10": 139.57,
+   "p90": 233.4,
+   "desvio": 34.6,
+   "silabas_s": 5.2,
+   "nota": "femenina; necesita léxico español propio en sherpa 2.x"
+  },
+  {
+   "voz": "Kokoro v1.0 em_alex @1.0",
+   "motor": "Kokoro v1.0 (sherpa-onnx 2.0.3 + léxico espeak-ng es-419)",
+   "f0_mediana": 133.7,
+   "p10": 105.0,
+   "p90": 175.0,
+   "desvio": 26.2,
+   "silabas_s": 4.95,
+   "nota": "masculina, mediana ~134"
+  },
+  {
+   "voz": "Kokoro v1.0 em_santa @1.0",
+   "motor": "Kokoro v1.0 (sherpa-onnx 2.0.3 + léxico espeak-ng es-419)",
+   "f0_mediana": 143.83,
+   "p10": 101.0,
+   "p90": 199.5,
+   "desvio": 39.57,
+   "silabas_s": 5.04,
+   "nota": "masculina, mediana ~139"
+  },
+  {
+   "voz": "Supertonic 3 sid 2 @1.1 +1 st",
+   "motor": "Supertonic 3",
+   "f0_mediana": 185.47,
+   "p10": 142.4,
+   "p90": 241.93,
+   "desvio": 39.33,
+   "silabas_s": 4.97,
+   "nota": "ajuste fino [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 2 @1.25 0 st",
+   "motor": "Supertonic 3",
+   "f0_mediana": 183.0,
+   "p10": 140.53,
+   "p90": 238.27,
+   "desvio": 38.07,
+   "silabas_s": 5.68,
+   "nota": "sin ajuste de tono [3 frases]"
+  },
+  {
+   "voz": "Supertonic 3 sid 2 @1.25 +1 st",
+   "motor": "Supertonic 3",
+   "f0_mediana": 194.03,
+   "p10": 150.57,
+   "p90": 252.4,
+   "desvio": 40.1,
+   "silabas_s": 5.68,
+   "nota": "ELEGIDA (antes de producir) [3 frases]"
+  }
+ ],
+ "pendientes": [
+  "Escuchar y aprobar/rechazar la voz: es FEMENINA (la única forma de acercarse a 190 Hz con voces libres). Si el narrador de referencia es hombre, la alternativa es Supertonic sid 5 +2 semitonos (mediana ~160 Hz).",
+  "Ninguna voz sintética llega a la variación de la referencia (desvío ~40 vs 80 Hz, p90 251 vs 325).",
+  "Si se aprueba: actualizar itzblanky.md §3.5 y gen_st.py con esta receta (src/prueba_voz_01/VOZ.md).",
+  "Video de prueba: no se programa ni se publica; la premisa no se anotó en blanky-premisas.md."
+ ]
+}
