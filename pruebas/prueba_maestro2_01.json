@@ -1,0 +1,46 @@
+{
+ "archivo": "pruebas/prueba_maestro2_01.mp4",
+ "titulo": "EN ESTE PUEBLO CADA MAÑANA CAE DEL CIELO UN AVION DE PAPEL Y QUIEN LO ATRAPA TIENE QUE OBEDECER!",
+ "prueba": true,
+ "publicar": false,
+ "duracion": 77.27,
+ "formato": "1080x1920 nativo, 30 fps (2318 cuadros), H.264 High yuv420p BT.709 faststart, AAC estéreo 48 kHz 192k, -14,1 LUFS, pico real -2,6 dBTP",
+ "voz": {
+  "motor": "Supertonic 3 sid 8, base 1.28, locución natural (oraciones enteras, 3 tomas por ASR, pausas por puntuación, velocidad 1,216-1,338)",
+  "semitonos": 3,
+  "metodo": "rubberband (ffmpeg) pitchq=quality, formantes desplazados, duración conservada; aplicado por oración después de la locución natural; ASR >= 0,97 controlado después del tono",
+  "f0_antes": 119.8,
+  "f0_despues": 142.4,
+  "desvio_entre_frases_st": 0.12,
+  "energia_5_9k_db_vs_original": 2.44,
+  "pico_voice_wav_dbfs": -0.45,
+  "asr": 1.0,
+  "asr_detalle": "mejor de Whisper small y Parakeet TDT v3 por línea sobre el MP4 final: 1,00 en 18/18 líneas; Whisper solo da 0,94 en s17 («gracias») y 0,71 en s11 (niña, sin efecto)",
+  "personajes": "girl (sid 2) y mom (sid 3) sin efecto chipmunk",
+  "comparacion": "rb_shift vs rb_keep vs rb_crisp vs rs_tempo a +2 y +3 sobre frase rápida, emocional y de palabras largas (ver src/prueba_maestro2_01/VOZ.md)"
+ },
+ "matriz": {
+  "historia_y_retencion": 2,
+  "consistencia_y_expresividad_de_personajes": 2,
+  "escenarios_y_continuidad": 2,
+  "animacion_e_interacciones": 1,
+  "camara_montaje_y_composicion": 1,
+  "subtitulos_voz_y_sonido": 2,
+  "total": 10
+ },
+ "criticos": [],
+ "qc": {
+  "qc_py": "PASS",
+  "qc_subs7": "PASS (1 aviso: Whisper en s17)",
+  "test_movimiento": "8/1007 ventanas quietas (0,8 %)",
+  "asr_mp4": 1.0
+ },
+ "limitaciones": [
+  "La voz se eligió por medidas y ASR: nadie la escuchó; +3 st puede sonar más nasal de lo buscado (con +2 la F0 quedaba en 130-135 Hz, todavía grave por el criterio medido)",
+  "Velocidad mínima usada 1,216 (0,004 por debajo de 1,22)",
+  "Licencia de Numbers (Marble Music) sin documentar (pendiente del usuario)",
+  "Animación: la multitud sube la colina en bloque y los aviones en la mano quedan chicos en los planos generales; los dedos tapan un poco el texto de las hojas",
+  "Cámara: varios planos muy cerrados; en la llegada el brazo tapa la cara al tomar el avión; el detalle de la venda se ve en penumbra; una aspa cruza por detrás del balcón",
+  "Sin revisión humana de la sincronía a velocidad normal: solo hojas de contactos, muestras y QC automático"
+ ]
+}
